@@ -20,7 +20,10 @@
     }
   },
   "types": "./dist/index.d.ts",
-  "sideEffects": ["./src/analyzers/typemap.ts", "./dist/analyzers/typemap.js"],
+  "sideEffects": [
+    "./src/analyzers/typemap.ts",
+    "./dist/analyzers/typemap.js"
+  ],
   "publishConfig": {
     "access": "public"
   },
