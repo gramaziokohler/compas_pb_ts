@@ -10,7 +10,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file compas_pb/generated/geometry.proto.
  */
 export const file_compas_pb_generated_geometry: GenFile = /*@__PURE__*/
-  fileDesc("CiJjb21wYXNfcGIvZ2VuZXJhdGVkL2dlb21ldHJ5LnByb3RvEg5jb21wYXNfcGIuZGF0YSJICglQb2ludERhdGESDAoEZ3VpZBgBIAEoCRIMCgRuYW1lGAIgASgJEgkKAXgYAyABKAESCQoBeRgEIAEoARIJCgF6GAUgASgBIkkKClZlY3RvckRhdGESDAoEZ3VpZBgBIAEoCRIMCgRuYW1lGAIgASgJEgkKAXgYAyABKAESCQoBeRgEIAEoARIJCgF6GAUgASgBIqcBCglGcmFtZURhdGESDAoEZ3VpZBgBIAEoCRIMCgRuYW1lGAIgASgJEigKBXBvaW50GAMgASgLMhkuY29tcGFzX3BiLmRhdGEuUG9pbnREYXRhEikKBXhheGlzGAQgASgLMhouY29tcGFzX3BiLmRhdGEuVmVjdG9yRGF0YRIpCgV5YXhpcxgFIAEoCzIaLmNvbXBhc19wYi5kYXRhLlZlY3RvckRhdGEifQoJUGxhbmVEYXRhEgwKBGd1aWQYASABKAkSDAoEbmFtZRgCIAEoCRIoCgVwb2ludBgDIAEoCzIZLmNvbXBhc19wYi5kYXRhLlBvaW50RGF0YRIqCgZub3JtYWwYBCABKAsyGi5jb21wYXNfcGIuZGF0YS5WZWN0b3JEYXRhIlgKDlF1YXRlcm5pb25EYXRhEgwKBGd1aWQYASABKAkSDAoEbmFtZRgCIAEoCRIJCgF3GAMgASgBEgkKAXgYBCABKAESCQoBeRgFIAEoARIJCgF6GAYgASgBIngKCExpbmVEYXRhEgwKBGd1aWQYASABKAkSDAoEbmFtZRgCIAEoCRIoCgVzdGFydBgDIAEoCzIZLmNvbXBhc19wYi5kYXRhLlBvaW50RGF0YRImCgNlbmQYBCABKAsyGS5jb21wYXNfcGIuZGF0YS5Qb2ludERhdGEiYgoKQ2lyY2xlRGF0YRIMCgRndWlkGAEgASgJEgwKBG5hbWUYAiABKAkSDgoGcmFkaXVzGAMgASgBEigKBWZyYW1lGAQgASgLMhkuY29tcGFzX3BiLmRhdGEuRnJhbWVEYXRhInkKB0FyY0RhdGESDAoEZ3VpZBgBIAEoCRIMCgRuYW1lGAIgASgJEioKBmNpcmNsZRgDIAEoCzIaLmNvbXBhc19wYi5kYXRhLkNpcmNsZURhdGESEwoLc3Rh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");
+  fileDesc("CiJjb21wYXNfcGIvZ2VuZXJhdGVkL2dlb21ldHJ5LnByb3RvEg5jb21wYXNfcGIuZGF0YSJICglQb2ludERhdGESDAoEZ3VpZBgBIAEoCRIMCgRuYW1lGAIgASgJEgkKAXgYAyABKAESCQoBeRgEIAEoARIJCgF6GAUgASgBIkkKClZlY3RvckRhdGESDAoEZ3VpZBgBIAEoCRIMCgRuYW1lGAIgASgJEgkKAXgYAyABKAESCQoBeRgEIAEoARIJCgF6GAUgASgBIqcBCglGcmFtZURhdGESDAoEZ3VpZBgBIAEoCRIMCgRuYW1lGAIgASgJEigKBXBvaW50GAMgASgLMhkuY29tcGFzX3BiLmRhdGEuUG9pbnREYXRhEikKBXhheGlzGAQgASgLMhouY29tcGFzX3BiLmRhdGEuVmVjdG9yRGF0YRIpCgV5YXhpcxgFIAEoCzIaLmNvbXBhc19wYi5kYXRhLlZlY3RvckRhdGEifQoJUGxhbmVEYXRhEgwKBGd1aWQYASABKAkSDAoEbmFtZRgCIAEoCRIoCgVwb2ludBgDIAEoCzIZLmNvbXBhc19wYi5kYXRhLlBvaW50RGF0YRIqCgZub3JtYWwYBCABKAsyGi5jb21wYXNfcGIuZGF0YS5WZWN0b3JEYXRhIlgKDlF1YXRlcm5pb25EYXRhEgwKBGd1aWQYASABKAkSDAoEbmFtZRgCIAEoCRIJCgF3GAMgASgBEgkKAXgYBCABKAESCQoBeRgFIAEoARIJCgF6GAYgASgBIngKCExpbmVEYXRhEgwKBGd1aWQYASABKAkSDAoEbmFtZRgCIAEoCRIoCgVzdGFydBgDIAEoCzIZLmNvbXBhc19wYi5kYXRhLlBvaW50RGF0YRImCgNlbmQYBCABKAsyGS5jb21wYXNfcGIuZGF0YS5Qb2ludERhdGEiYgoKQ2lyY2xlRGF0YRIMCgRndWlkGAEgASgJEgwKBG5hbWUYAiABKAkSDgoGcmFkaXVzGAMgASgBEigKBWZyYW1lGAQgASgLMhkuY29tcGFzX3BiLmRhdGEuRnJhbWVEYXRhInkKB0FyY0RhdGESDAoEZ3VpZBgBIAEoCRIMCgRuYW1lGAIgASgJEioKBmNpcmNsZRgDIAEoCzIaLmNvbXBhc19wYi5kYXRhLkNpcmNsZURhdGESEwoLc3Rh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");
 
 /**
  * @generated from message compas_pb.data.PointData
@@ -750,6 +750,111 @@ export const PointcloudDataSchema: GenMessage<PointcloudData> = /*@__PURE__*/
   messageDesc(file_compas_pb_generated_geometry, 20);
 
 /**
+ * * Gaussian splats as arrays, read back without loss. For the compact, lossy SPZ form see SpzData. 
+ *
+ * @generated from message compas_pb.data.GaussianSplatsData
+ */
+export type GaussianSplatsData = Message<"compas_pb.data.GaussianSplatsData"> & {
+  /**
+   * @generated from field: string guid = 1;
+   */
+  guid: string;
+
+  /**
+   * @generated from field: string name = 2;
+   */
+  name: string;
+
+  /**
+   * degree of the spherical harmonics, 0 to 4
+   *
+   * @generated from field: uint32 degree = 3;
+   */
+  degree: number;
+
+  /**
+   * @generated from field: bool antialiased = 4;
+   */
+  antialiased: boolean;
+
+  /**
+   * flat x, y, z per splat
+   *
+   * @generated from field: repeated double positions = 5;
+   */
+  positions: number[];
+
+  /**
+   * flat, 3 per splat: standard deviations along the local axes
+   *
+   * @generated from field: repeated float scales = 6;
+   */
+  scales: number[];
+
+  /**
+   * flat, 4 per splat: unit quaternions w, x, y, z
+   *
+   * @generated from field: repeated float rotations = 7;
+   */
+  rotations: number[];
+
+  /**
+   * 1 per splat, between 0 and 1
+   *
+   * @generated from field: repeated float opacities = 8;
+   */
+  opacities: number[];
+
+  /**
+   * flat, (degree + 1)^2 coefficients per splat with r, g, b innermost
+   *
+   * @generated from field: repeated float sh = 9;
+   */
+  sh: number[];
+};
+
+/**
+ * Describes the message compas_pb.data.GaussianSplatsData.
+ * Use `create(GaussianSplatsDataSchema)` to create a new message.
+ */
+export const GaussianSplatsDataSchema: GenMessage<GaussianSplatsData> = /*@__PURE__*/
+  messageDesc(file_compas_pb_generated_geometry, 21);
+
+/**
+ * * Gaussian splats as a complete SPZ file (https://github.com/nianticlabs/spz), carried unchanged.
+ *  SPZ is about five times smaller than GaussianSplatsData and renderers such as Spark and
+ *  three.js load it directly, but it quantizes every attribute and limits positions to
+ *  24-bit fixed-point numbers. 
+ *
+ * @generated from message compas_pb.data.SpzData
+ */
+export type SpzData = Message<"compas_pb.data.SpzData"> & {
+  /**
+   * @generated from field: string guid = 1;
+   */
+  guid: string;
+
+  /**
+   * @generated from field: string name = 2;
+   */
+  name: string;
+
+  /**
+   * gzip-compressed (versions 2 and 3) or Zstandard-compressed (version 4)
+   *
+   * @generated from field: bytes data = 3;
+   */
+  data: Uint8Array;
+};
+
+/**
+ * Describes the message compas_pb.data.SpzData.
+ * Use `create(SpzDataSchema)` to create a new message.
+ */
+export const SpzDataSchema: GenMessage<SpzData> = /*@__PURE__*/
+  messageDesc(file_compas_pb_generated_geometry, 22);
+
+/**
  * @generated from message compas_pb.data.TransformationData
  */
 export type TransformationData = Message<"compas_pb.data.TransformationData"> & {
@@ -776,7 +881,7 @@ export type TransformationData = Message<"compas_pb.data.TransformationData"> & 
  * Use `create(TransformationDataSchema)` to create a new message.
  */
 export const TransformationDataSchema: GenMessage<TransformationData> = /*@__PURE__*/
-  messageDesc(file_compas_pb_generated_geometry, 21);
+  messageDesc(file_compas_pb_generated_geometry, 23);
 
 /**
  * @generated from message compas_pb.data.TranslationData
@@ -803,7 +908,7 @@ export type TranslationData = Message<"compas_pb.data.TranslationData"> & {
  * Use `create(TranslationDataSchema)` to create a new message.
  */
 export const TranslationDataSchema: GenMessage<TranslationData> = /*@__PURE__*/
-  messageDesc(file_compas_pb_generated_geometry, 22);
+  messageDesc(file_compas_pb_generated_geometry, 24);
 
 /**
  * @generated from message compas_pb.data.RotationData
@@ -832,7 +937,7 @@ export type RotationData = Message<"compas_pb.data.RotationData"> & {
  * Use `create(RotationDataSchema)` to create a new message.
  */
 export const RotationDataSchema: GenMessage<RotationData> = /*@__PURE__*/
-  messageDesc(file_compas_pb_generated_geometry, 23);
+  messageDesc(file_compas_pb_generated_geometry, 25);
 
 /**
  * @generated from message compas_pb.data.ScaleData
@@ -861,7 +966,7 @@ export type ScaleData = Message<"compas_pb.data.ScaleData"> & {
  * Use `create(ScaleDataSchema)` to create a new message.
  */
 export const ScaleDataSchema: GenMessage<ScaleData> = /*@__PURE__*/
-  messageDesc(file_compas_pb_generated_geometry, 24);
+  messageDesc(file_compas_pb_generated_geometry, 26);
 
 /**
  * @generated from message compas_pb.data.ReflectionData
@@ -890,7 +995,7 @@ export type ReflectionData = Message<"compas_pb.data.ReflectionData"> & {
  * Use `create(ReflectionDataSchema)` to create a new message.
  */
 export const ReflectionDataSchema: GenMessage<ReflectionData> = /*@__PURE__*/
-  messageDesc(file_compas_pb_generated_geometry, 25);
+  messageDesc(file_compas_pb_generated_geometry, 27);
 
 /**
  * @generated from message compas_pb.data.ShearData
@@ -919,7 +1024,7 @@ export type ShearData = Message<"compas_pb.data.ShearData"> & {
  * Use `create(ShearDataSchema)` to create a new message.
  */
 export const ShearDataSchema: GenMessage<ShearData> = /*@__PURE__*/
-  messageDesc(file_compas_pb_generated_geometry, 26);
+  messageDesc(file_compas_pb_generated_geometry, 28);
 
 /**
  * @generated from message compas_pb.data.ProjectionData
@@ -948,5 +1053,5 @@ export type ProjectionData = Message<"compas_pb.data.ProjectionData"> & {
  * Use `create(ProjectionDataSchema)` to create a new message.
  */
 export const ProjectionDataSchema: GenMessage<ProjectionData> = /*@__PURE__*/
-  messageDesc(file_compas_pb_generated_geometry, 27);
+  messageDesc(file_compas_pb_generated_geometry, 29);
 
