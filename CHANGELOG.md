@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.0.2](https://github.com/gramaziokohler/compas_pb_ts/compare/compas-pb-ts-v3.0.1...compas-pb-ts-v3.0.2) (2026-12-08)
+
+
+### Bug Fixes
+
+* keep the type registry in bundled builds ([025db7e](https://github.com/gramaziokohler/compas_pb_ts/commit/025db7e23a52c9c54b9663b4c31d764686c38886))
+* keep the type registry in bundled builds ([c07ff31](https://github.com/gramaziokohler/compas_pb_ts/commit/c07ff31859de284fce013edf4a153d59483b862d))
+
 ## [3.0.1](https://github.com/gramaziokohler/compas_pb_ts/compare/compas-pb-ts-v3.0.0...compas-pb-ts-v3.0.1) (2026-10-14)
 
 
