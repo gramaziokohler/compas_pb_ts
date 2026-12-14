@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.1.0](https://github.com/gramaziokohler/compas_pb_ts/compare/compas-pb-ts-v3.0.2...compas-pb-ts-v3.1.0) (2026-12-14)
+
+
+### Features
+
+* COMPAS 3 interoperability and Gaussian splats ([0944f02](https://github.com/gramaziokohler/compas_pb_ts/commit/0944f02ccda3427895397f03268abc308cbe2023))
+* read Gaussian splats as arrays and as SPZ files ([967b462](https://github.com/gramaziokohler/compas_pb_ts/commit/967b462d460e36569eb4647cb7d5dbd5d189577f))
+
 ## [3.0.2](https://github.com/gramaziokohler/compas_pb_ts/compare/compas-pb-ts-v3.0.1...compas-pb-ts-v3.0.2) (2026-12-08)
 
 
